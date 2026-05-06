@@ -1,0 +1,6 @@
+{
+    "name": "com.gokhanttn.nexusui.deps",
+    "version": "1.0.0",
+    "displayName": "NexusUI Dependencies",
+    "description": "Jint and Acornima for NexusUI"
+  }
